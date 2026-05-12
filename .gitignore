@@ -1,0 +1,33 @@
+# Dependencies
+**/node_modules/
+
+# Env secrets
+**/.env
+**/.env.local
+**/.env.production
+**/.env.production.local
+**/.env.staging
+**/.env.*.local
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Build outputs
+**/dist/
+**/build/
+**/.next/
+
+# Uploads
+**/public/uploads/
+**/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
